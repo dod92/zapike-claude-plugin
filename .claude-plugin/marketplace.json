@@ -3,7 +3,7 @@
   "name": "zapike",
   "description": "Zapike's plugin for Claude: social media scheduling and analytics.",
   "owner": {
-    "name": "Kawigraphics",
+    "name": "Zapike",
     "email": "hello@zapike.com"
   },
   "plugins": [
