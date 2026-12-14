@@ -1,0 +1,20 @@
+{
+  "name": "zapike",
+  "version": "1.0.0",
+  "description": "Check scheduled posts, social analytics and drafts in Zapike, save post ideas, and schedule posts that your team approves in Zapike before they go out.",
+  "author": {
+    "name": "Kawigraphics",
+    "email": "hello@zapike.com",
+    "url": "https://zapike.com"
+  },
+  "homepage": "https://zapike.com/guides/ai-assistants",
+  "privacyPolicyUrl": "https://zapike.com/privacy",
+  "license": "Proprietary",
+  "keywords": [
+    "social media",
+    "scheduling",
+    "content calendar",
+    "analytics",
+    "marketing"
+  ]
+}

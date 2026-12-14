@@ -1,0 +1,21 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "zapike",
+  "description": "Zapike's plugin for Claude: social media scheduling and analytics.",
+  "owner": {
+    "name": "Kawigraphics",
+    "email": "hello@zapike.com"
+  },
+  "plugins": [
+    {
+      "name": "zapike",
+      "description": "Check scheduled posts, social analytics and drafts in Zapike, save post ideas, and schedule posts that your team approves in Zapike before they go out.",
+      "author": {
+        "name": "Kawigraphics"
+      },
+      "category": "productivity",
+      "source": "./",
+      "homepage": "https://zapike.com/guides/ai-assistants"
+    }
+  ]
+}
