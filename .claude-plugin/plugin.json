@@ -8,7 +8,7 @@
     "url": "https://zapike.com"
   },
   "homepage": "https://zapike.com/guides/ai-assistants",
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://zapike.com/privacy",
   "license": "Proprietary",
   "keywords": [
